@@ -82,6 +82,4 @@ _Add plots and a table here as milestones are completed (RMSE vs. noise, vs. out
 | Public dataset sequence | ATE / RPE | _fill in_ |
 | C++ runtime per frame | ms (x86 / arm64 emulated) | _fill in_ |
 
-## License
 
-MIT
