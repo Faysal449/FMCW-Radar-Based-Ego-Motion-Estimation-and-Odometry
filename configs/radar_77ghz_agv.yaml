@@ -1,0 +1,8 @@
+# Example FMCW radar configuration for a low-speed AGV scenario.
+# Derived values (range/velocity resolution, limits) are computed in radarkit.config.
+fc: 77000000000        # carrier frequency [Hz]
+bandwidth: 1000000000  # sweep bandwidth [Hz]
+chirp_time: 0.00005    # chirp duration [s] (50 us)
+n_samples: 512         # ADC samples per chirp
+n_chirps: 128          # chirps per frame
+n_rx: 4                # receive antennas, lambda/2 spacing
